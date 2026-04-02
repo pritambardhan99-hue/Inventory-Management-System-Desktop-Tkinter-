@@ -57,8 +57,8 @@ from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from tkcalendar import DateEntry
 
 # ── Email credentials (move to .env in production) ──────────
-SENDER_EMAIL    = "lalbaghenterprises@gmail.com"
-SENDER_PASSWORD = "lojn yuaa tcfn rqxa"
+SENDER_EMAIL    = 
+SENDER_PASSWORD = 
 
 APP_TITLE = "Inventory Management System"
 
@@ -1744,22 +1744,7 @@ class SectionProducts(tk.Frame):
         messagebox.showinfo("Barcode","Barcode generated successfully")
 
 
-# ============================================================
-# CUSTOMERS
-# ============================================================
 
-# ============================================================
-# ============================================================
-# SECTION CUSTOMERS — no loyalty, clean
-# SECTION SALES     — no loyalty, proper USB barcode scanner
-#
-# Scanner behaviour:
-#   - USB scanner = keyboard wedge (types barcode + Enter)
-#   - Hidden entry always focused in Sales section
-#   - On scan: auto add to cart with qty 1
-#   - Beep: success tone (1000 Hz) / error tone (400 Hz)
-#   - Scans product_id or barcode field from products table
-# ============================================================
 
 import datetime as dt
 import os
@@ -1784,8 +1769,8 @@ from reportlab.graphics.shapes import Drawing
 # INVOICE CONSTANTS  — paste at module level in your main file
 # ============================================================
 
-COMPANY_NAME  = "LALBAGH ENTERPRISE"
-COMPANY_ADDR  = "77, Omrahgang, Lalbagh, Murshidabad, West Bengal - 742149"
+COMPANY_NAME  = ""
+COMPANY_ADDR  = ""
 COMPANY_GSTIN = "19AAAAA0000A1ZA"
 COMPANY_PHONE = "+91 99999 00000"
 
